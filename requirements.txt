@@ -2,3 +2,4 @@ Flask>=3.0
 python-dotenv>=1.0
 # Optional -- only needed for real AI replies instead of the rule-based fallback:
 groq>=0.11
+gunicorn
