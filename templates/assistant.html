@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Assistant{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Assistant</h1>
+  <div id="chat-window" class="chat-window"></div>
+  <form id="chat-form" class="chat-input-row">
+    <input type="text" id="chat-input" placeholder="Ask a question..." autocomplete="off">
+    <button type="submit" class="primary-btn">Send</button>
+  </form>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+{% endblock %}

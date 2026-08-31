@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Home · Build Engineering Council Exam{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Build Engineering Council Exam</h1>
+  <p>A small Flask web app for: build engineering council exam muck test portal; the portal generate random engineering related MCQ and student will get practise</p>
+  <p><a class="primary-btn" href="{{ url_for('items') }}">View items</a></p>
+</section>
+{% endblock %}

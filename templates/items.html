@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Items{% endblock %}
+{% block content %}
+<section class="panel">
+  <h1>Items</h1>
+  <form id="item-form" class="item-form">
+    <input type="text" id="item-title" placeholder="Title" required>
+    <input type="text" id="item-desc" placeholder="Description">
+    <button type="submit" class="primary-btn">Add</button>
+  </form>
+  <ul id="item-list" class="item-list"></ul>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/items.js') }}"></script>
+{% endblock %}
